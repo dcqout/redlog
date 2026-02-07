@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "redlog",
+	"version": "${version}",
+	"name": "Redstone underwater",
+	"description": "Waterlogging for redstone.",
+	"authors": [
+		"Dcqout"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/redstone-underwater",
+		"sources": "https://github.com/dcqout/redlog"
+	},
+	"license": "MPL-2.0",
+	"icon": "assets/redlog/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dcq.wlog.Redlog"
+		]
+	},
+	"mixins": [
+		"redlog.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

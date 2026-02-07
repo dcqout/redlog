@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "dcq.wlog_mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"BlockM",
+		"RedstoneBlockM"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
